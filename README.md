@@ -8,3 +8,5 @@ Les données correspondent à des mesures de densité optique (DO600) réalisée
 ## Licence
 Ce projet est distribué sous licence MIT
 Réalisé par :oukili nessrine 
+## Méthode
+Le taux de croissance est calculé sur la phase exponentielle.
